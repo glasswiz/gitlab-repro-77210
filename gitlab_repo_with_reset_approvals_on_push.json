@@ -1,0 +1,72 @@
+{
+  "id": 12345,
+  "name": "example-repo",
+  "web_url": "https://gitlab.com/example/example-repo",
+  "approvals_before_merge": 1,
+  "reset_approvals_on_push": true,
+  "only_allow_merge_if_pipeline_succeeds": true,
+  "only_allow_merge_if_all_discussions_are_resolved": true,
+  "remove_source_branch_after_merge": true,
+  "printing_merge_request_link_enabled": true,
+  "merge_requests_template": null,
+  "merge_requests_rebase_enabled": false,
+  "default_branch": "main",
+  "statistics": {
+    "commit_count": 100,
+    "storage_size": 1024,
+    "repository_size": 1024,
+    "wiki_size": 0,
+    "lfs_objects_size": 0,
+    "job_artifacts_size": 0,
+    "packages_size": 0,
+    "snippets_size": 0
+  },
+  "container_registry_enabled": true,
+  "wiki_enabled": true,
+  "issues_enabled": true,
+  "merge_requests_enabled": true,
+  "jobs_enabled": true,
+  "snippets_enabled": true,
+  "shared_runners_enabled": true,
+  "lfs_enabled": true,
+  "creator_id": 123,
+  "namespace": {
+    "id": 456,
+    "name": "example-group",
+    "path": "example-group",
+    "kind": "group",
+    "full_path": "example-group"
+  },
+  "import_status": "none",
+  "import_error": null,
+  "permissions": {
+    "project_access": null,
+    "group_access": null
+  },
+  "archived": false,
+  "visibility": "private",
+  "owner": {
+    "id": 123,
+    "name": "John Doe",
+    "username": "johndoe",
+    "state": "active",
+    "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/123/avatar.png",
+    "web_url": "https://gitlab.com/johndoe"
+  },
+  "resolve_outdated_diff_discussions": false,
+  "container_expiration_policy": {
+    "cadence": "1d",
+    "enabled": false,
+    "keep_n": 10,
+    "older_than": "90d",
+    "name_regex": ".*",
+    "name_regex_keep": null,
+    "next_run_at": "2025-08-05T10:00:00.000Z"
+  },
+  "issues_template": null,
+  "squash_option": "default_off",
+  "external_authorization_classification_label": null,
+  "suggestion_commit_message": null,
+  "merge_commit_template": null,
+  "squash_commit_template": null
+}
